@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Logout -->
+    <button onclick="logout()" class="logout-btn">
+        <i class="fa fa-sign-out-alt"></i> Logout
+    </button>
+
+    <h1>💼 Employee Management</h1>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search..." onkeyup="searchEmployee()">
+
+    <!-- Form -->
+    <form id="empForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="role" placeholder="Role" required>
+        <input type="number" id="salary" placeholder="Salary" required>
+        <button type="submit">
+            <i class="fa fa-plus"></i> Add
+        </button>
+    </form>
+
+    <!-- Error -->
+    <p id="errorMsg" class="error"></p>
+
+    <!-- Table Card -->
+    <div class="card">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Role</th>
+                    <th>Salary</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
